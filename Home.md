@@ -5,4 +5,4 @@ Note: This is so far compatible with Unity 2017.3.0
 This page is currently under work!
 
 Running the application:
-Run from OGGB>
+videoExperience/Assets/OGGB/Scenes/StartScenes/ only scene in here
